@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Lightweight Kubernetes certification simulator (CKA, CKAD, CKS, KCNA, KCSA)",
   "homepage": "https://github.com/WhoisMonesh/kube-forge",
   "license": "Apache-2.0",
-  "url": "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.3.1.zip",
-  "hash": "f606eae934930f4093d5252f2bf9546e5a1ade7f48146ef5677db5ba7bc3da3e",
-  "extract_dir": "kube-forge-0.3.1",
+  "url": "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.3.2.zip",
+  "hash": "bb7dae65ed508c13a6cae21fec00bf3801d12fbd53a06ce1a3b24cb2170c85a5",
+  "extract_dir": "kube-forge-0.3.2",
   "notes": [
     "Full hands-on labs require Docker Desktop (winget install Docker.DockerDesktop).",
     "Start the simulator from Git Bash or WSL inside the installed directory: ./kf doctor && ./kf up"
