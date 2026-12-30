@@ -1,14 +1,15 @@
 {
-  "version": "0.4.0",
-  "description": "Lightweight Kubernetes certification simulator (CKA, CKAD, CKS, KCNA, KCSA)",
+  "version": "0.7.1",
+  "description": "Lightweight Kubernetes certification simulator (CKA, CKAD, CKS, KCNA, KCSA, Capstone SEV-1 — 243 tasks)",
   "homepage": "https://github.com/WhoisMonesh/kube-forge",
   "license": "Apache-2.0",
-  "url": "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.4.0.zip",
-  "hash": "597b4c84a917445af9744c959ce26e34811b26317bfa218ab60f312102f1ca1f",
-  "extract_dir": "kube-forge-0.4.0",
+  "url": "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.7.1.zip",
+  "hash": "72dd442742c1404f977bbe9cad8f38b01ec9666d56053110b7d1fcd985265578",
+  "extract_dir": "kube-forge-0.7.1",
   "notes": [
-    "Full hands-on labs require Docker Desktop (winget install Docker.DockerDesktop).",
-    "Start the simulator from Git Bash or WSL inside the installed directory: ./kf doctor && ./kf up"
+    "Full hands-on labs require Docker Desktop (winget install Docker.DockerDesktop) or Rancher Desktop.",
+    "Start the simulator from Git Bash or WSL inside the installed directory: ./kf doctor && ./kf up",
+    "Zero-install browser mode (WASM + Tabernetes): https://whoismonesh.github.io/kube-forge/"
   ],
   "checkver": "github",
   "autoupdate": {
